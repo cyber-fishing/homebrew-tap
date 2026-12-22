@@ -28,9 +28,11 @@ cask "pica" do
         must_succeed: false
   end
 
+  uninstall quit: "io.github.cyber-fishing.pica"
+
   zap trash: [
     "~/Library/Application Support/Pica",
     "~/Library/Caches/Pica",
-    "~/Library/Preferences/dev.pica.desktop.plist",
+    "~/Library/Preferences/io.github.cyber-fishing.pica.plist",
   ]
 end
