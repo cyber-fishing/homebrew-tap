@@ -1,9 +1,9 @@
 cask "retty" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.4.0"
-  sha256 arm:   "8518446088efc41875d7288075c15138d84ee04a3d6410ecf5e9a3a98bc40c5e",
-         intel: "f961c226377adeb8a461b6069acad7ae9e451ec7884fae2b9512e31b97b2a21f"
+  version "1.5.0"
+  sha256 arm:   "2d559ac2619c885a8123a8e7c1a8cf0b7772aaae2fd180e756264ab7e6cf14c5",
+         intel: "4cf79324a2b84ae20290b17255969a0c3f7db38e115475aab6eaf3470587740c"
 
   url "https://github.com/cyber-fishing/retty/releases/download/v#{version}/Retty-#{version}-#{arch}.dmg"
   name "Retty"
