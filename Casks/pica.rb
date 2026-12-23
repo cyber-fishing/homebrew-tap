@@ -1,9 +1,9 @@
 cask "pica" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.0.9"
-  sha256 arm:   "3486bd5230fc43c78dec2e599fcefbebdd4d1df33ddd3fd064920328eb00a3fc",
-         intel: "a4e0fbf47766e7114e1a30920cb1a23df1b2e5e1cf2b4ad476b2d758d3ea0fa5"
+  version "1.0.10"
+  sha256 arm:   "4bfe7e2258fec162f2785c1a7518ca0ba8477a09e09a6a0cbf81ef2b8f074a8b",
+         intel: "d3d23bc3f876ae13b80355b887a4e7300874e44c594a4f65dacae5e5cae3097a"
 
   url "https://github.com/cyber-fishing/pica/releases/download/v#{version}/Pica-#{version}-#{arch}.dmg"
   name "Pica"

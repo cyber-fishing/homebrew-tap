@@ -1,6 +1,6 @@
 cask "sakana" do
-  version "0.10.1"
-  sha256 "6519c3863cf8c1e29ef884ae8522898aceb4fed0cd0ae415c104f72533ce7260"
+  version "0.11.0"
+  sha256 "fc1320fec02cf8f7bafa7df8b0d59c26c865b4755cac67bc6219dc10b4538fb6"
 
   url "https://github.com/cyber-fishing/sakana/releases/download/v#{version}/sakana-v#{version}-macos-arm64.dmg"
   name "sakana"
