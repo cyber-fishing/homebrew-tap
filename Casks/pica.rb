@@ -1,9 +1,9 @@
 cask "pica" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.1.1"
-  sha256 arm:   "4c892f37d65149970c3f5ddd38338cc172d26a28ed203b4573228f7118310cb1",
-         intel: "253c9494115bbe15f2ba6dd85070de69c8b3525e00cb260fdcea5d1d08dbaaef"
+  version "1.1.2"
+  sha256 arm:   "bb97bcb32215eb345c88fdd0e44e2ef1f9d5e030301a1b83baddb9318012fe27",
+         intel: "c08e29cc731a4fd153df213bdd3d52bbdaa6f90fc127119a091c2cd0418580d1"
 
   url "https://github.com/isitlive/pica/releases/download/v#{version}/Pica-#{version}-#{arch}.dmg"
   name "Pica"
