@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sync Homebrew Casks (pica, retty, sakana) from cyber-fishing GitHub Releases."""
+"""Sync Homebrew Casks (pica, retty, sakana) from isitlive GitHub Releases."""
 
 from __future__ import annotations
 
@@ -38,10 +38,10 @@ def render_pica_cask(version: str, sha_arm64: str, sha_x86_64: str) -> str:
   sha256 arm:   "{sha_arm64}",
          intel: "{sha_x86_64}"
 
-  url "https://github.com/cyber-fishing/pica/releases/download/v#{{version}}/Pica-#{{version}}-#{{arch}}.dmg"
+  url "https://github.com/isitlive/pica/releases/download/v#{{version}}/Pica-#{{version}}-#{{arch}}.dmg"
   name "Pica"
   desc "Local-first native GPU Markdown knowledge workbench & AI Agent CLI control plane"
-  homepage "https://cyber-fishing.github.io/pica/"
+  homepage "https://isitlive.github.io/pica/"
 
   livecheck do
     url :url
@@ -61,12 +61,12 @@ def render_pica_cask(version: str, sha_arm64: str, sha_x86_64: str) -> str:
         must_succeed: false
   end
 
-  uninstall quit: "io.github.cyber-fishing.pica"
+  uninstall quit: "io.github.isitlive.pica"
 
   zap trash: [
     "~/Library/Application Support/Pica",
     "~/Library/Caches/Pica",
-    "~/Library/Preferences/io.github.cyber-fishing.pica.plist",
+    "~/Library/Preferences/io.github.isitlive.pica.plist",
   ]
 end
 '''
@@ -80,10 +80,10 @@ def render_retty_cask(version: str, sha_arm64: str, sha_x86_64: str) -> str:
   sha256 arm:   "{sha_arm64}",
          intel: "{sha_x86_64}"
 
-  url "https://github.com/cyber-fishing/retty/releases/download/v#{{version}}/Retty-#{{version}}-#{{arch}}.dmg"
+  url "https://github.com/isitlive/retty/releases/download/v#{{version}}/Retty-#{{version}}-#{{arch}}.dmg"
   name "Retty"
   desc "Native SSH terminal workspace with zero-config static daemon, persistent sessions, and Agent Scratchpad"
-  homepage "https://cyber-fishing.github.io/retty/"
+  homepage "https://isitlive.github.io/retty/"
 
   livecheck do
     url :url
@@ -118,10 +118,10 @@ def render_sakana_cask(version: str, sha_arm64: str) -> str:
   version "{version}"
   sha256 "{sha_arm64}"
 
-  url "https://github.com/cyber-fishing/sakana/releases/download/v#{{version}}/sakana-v#{{version}}-macos-arm64.dmg"
+  url "https://github.com/isitlive/sakana/releases/download/v#{{version}}/sakana-v#{{version}}-macos-arm64.dmg"
   name "sakana"
   desc "Lightweight native GPU launcher, clipboard manager, and bookmarks hub for macOS"
-  homepage "https://github.com/cyber-fishing/sakana"
+  homepage "https://github.com/isitlive/sakana"
 
   livecheck do
     url :url
@@ -141,12 +141,12 @@ def render_sakana_cask(version: str, sha_arm64: str) -> str:
         must_succeed: false
   end
 
-  uninstall quit: "com.cyber-fishing.sakana"
+  uninstall quit: "com.isitlive.sakana"
 
   zap trash: [
     "~/Library/Application Support/sakana",
-    "~/Library/Caches/com.cyber-fishing.sakana",
-    "~/Library/Preferences/com.cyber-fishing.sakana.plist",
+    "~/Library/Caches/com.isitlive.sakana",
+    "~/Library/Preferences/com.isitlive.sakana.plist",
   ]
 end
 '''
@@ -155,7 +155,7 @@ end
 def api_headers() -> dict[str, str]:
     headers = {
         "Accept": "application/vnd.github+json",
-        "User-Agent": "cyber-fishing-homebrew-tap-sync",
+        "User-Agent": "isitlive-homebrew-tap-sync",
     }
     token = os.environ.get("GH_TOKEN", "").strip()
     if token:
@@ -174,7 +174,7 @@ def fetch_release(repo: str, target_tag: str, headers: dict[str, str]) -> dict:
 
 
 def sync_app(app: str, target_tag: str, repo_root: pathlib.Path, headers: dict[str, str]) -> bool:
-    repo = f"cyber-fishing/{app}"
+    repo = f"isitlive/{app}"
     release = fetch_release(repo, target_tag, headers)
     if release.get("draft") or release.get("prerelease"):
         print(f"[{app}] Release is draft/prerelease; skipping.")

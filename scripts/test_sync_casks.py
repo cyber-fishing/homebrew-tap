@@ -26,8 +26,8 @@ class SyncCasksTests(unittest.TestCase):
         rb = sync_casks.render_pica_cask("1.0.7", "a" * 64, "b" * 64)
         self._assert_homebrew7_clean(rb)
         self.assertIn("depends_on macos: :monterey", rb)
-        self.assertIn('uninstall quit: "io.github.cyber-fishing.pica"', rb)
-        self.assertIn("~/Library/Preferences/io.github.cyber-fishing.pica.plist", rb)
+        self.assertIn('uninstall quit: "io.github.isitlive.pica"', rb)
+        self.assertIn("~/Library/Preferences/io.github.isitlive.pica.plist", rb)
         self.assertNotIn("dev.pica.desktop.plist", rb)
 
     def test_retty_cask(self) -> None:
@@ -43,8 +43,8 @@ class SyncCasksTests(unittest.TestCase):
         self.assertIn("depends_on arch: :arm64", rb)
         self.assertIn("depends_on macos: :ventura", rb)
         self.assertIn('app "sakana.app"', rb)
-        self.assertIn('uninstall quit: "com.cyber-fishing.sakana"', rb)
-        self.assertIn("~/Library/Preferences/com.cyber-fishing.sakana.plist", rb)
+        self.assertIn('uninstall quit: "com.isitlive.sakana"', rb)
+        self.assertIn("~/Library/Preferences/com.isitlive.sakana.plist", rb)
 
     def test_parse_sha_from_sums(self) -> None:
         sums = (

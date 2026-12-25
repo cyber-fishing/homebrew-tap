@@ -1,17 +1,17 @@
-# Homebrew Tap for cyber-fishing
+# Homebrew Tap for isitlive
 
-Official Homebrew Cask tap for macOS desktop apps from `cyber-fishing`:
+Official Homebrew Cask tap for macOS desktop apps from `isitlive`:
 
-- **[Pica](https://cyber-fishing.github.io/pica/)** — Local-first native GPU Markdown knowledge workbench & AI Agent CLI control plane
-- **[Retty](https://cyber-fishing.github.io/retty/)** — Native SSH terminal workspace with zero-config static daemon, persistent sessions, and Agent Scratchpad
-- **[sakana](https://github.com/cyber-fishing/sakana)** — Lightweight native GPU launcher, clipboard manager, and bookmarks hub for macOS (Apple Silicon)
+- **[Pica](https://isitlive.github.io/pica/)** — Local-first native GPU Markdown knowledge workbench & AI Agent CLI control plane
+- **[Retty](https://isitlive.github.io/retty/)** — Native SSH terminal workspace with zero-config static daemon, persistent sessions, and Agent Scratchpad
+- **[sakana](https://github.com/isitlive/sakana)** — Lightweight native GPU launcher, clipboard manager, and bookmarks hub for macOS (Apple Silicon)
 
 ## Install (macOS)
 
 ```bash
-brew install --cask cyber-fishing/tap/pica
-brew install --cask cyber-fishing/tap/retty
-brew install --cask cyber-fishing/tap/sakana
+brew install --cask isitlive/tap/pica
+brew install --cask isitlive/tap/retty
+brew install --cask isitlive/tap/sakana
 ```
 
 Pica and Retty also link their CLI binaries (`pica` / `retty`) onto your `PATH`.

@@ -2,10 +2,10 @@ cask "sakana" do
   version "0.11.0"
   sha256 "fc1320fec02cf8f7bafa7df8b0d59c26c865b4755cac67bc6219dc10b4538fb6"
 
-  url "https://github.com/cyber-fishing/sakana/releases/download/v#{version}/sakana-v#{version}-macos-arm64.dmg"
+  url "https://github.com/isitlive/sakana/releases/download/v#{version}/sakana-v#{version}-macos-arm64.dmg"
   name "sakana"
   desc "Lightweight native GPU launcher, clipboard manager, and bookmarks hub for macOS"
-  homepage "https://github.com/cyber-fishing/sakana"
+  homepage "https://github.com/isitlive/sakana"
 
   livecheck do
     url :url
@@ -25,11 +25,11 @@ cask "sakana" do
         must_succeed: false
   end
 
-  uninstall quit: "com.cyber-fishing.sakana"
+  uninstall quit: "com.isitlive.sakana"
 
   zap trash: [
     "~/Library/Application Support/sakana",
-    "~/Library/Caches/com.cyber-fishing.sakana",
-    "~/Library/Preferences/com.cyber-fishing.sakana.plist",
+    "~/Library/Caches/com.isitlive.sakana",
+    "~/Library/Preferences/com.isitlive.sakana.plist",
   ]
 end

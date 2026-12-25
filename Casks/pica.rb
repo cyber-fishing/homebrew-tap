@@ -5,10 +5,10 @@ cask "pica" do
   sha256 arm:   "91d5c23eba5e41421ffcd6a0d17c8a888e727f36871515834aa5af1c78535344",
          intel: "d6398f0cb3e409e1fc37dba8e733f2216bfb6719e9d354d666c743ad3db6aa3b"
 
-  url "https://github.com/cyber-fishing/pica/releases/download/v#{version}/Pica-#{version}-#{arch}.dmg"
+  url "https://github.com/isitlive/pica/releases/download/v#{version}/Pica-#{version}-#{arch}.dmg"
   name "Pica"
   desc "Local-first native GPU Markdown knowledge workbench & AI Agent CLI control plane"
-  homepage "https://cyber-fishing.github.io/pica/"
+  homepage "https://isitlive.github.io/pica/"
 
   livecheck do
     url :url
@@ -28,11 +28,11 @@ cask "pica" do
         must_succeed: false
   end
 
-  uninstall quit: "io.github.cyber-fishing.pica"
+  uninstall quit: "io.github.isitlive.pica"
 
   zap trash: [
     "~/Library/Application Support/Pica",
     "~/Library/Caches/Pica",
-    "~/Library/Preferences/io.github.cyber-fishing.pica.plist",
+    "~/Library/Preferences/io.github.isitlive.pica.plist",
   ]
 end
